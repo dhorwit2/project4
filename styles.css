@@ -1,0 +1,404 @@
+
+/* GENERAL PAGE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #f4f7ef;
+    color: #263b2a;
+    font-family: 'Nunito', sans-serif;
+}
+
+.page {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+
+/* HEADER */
+
+.header {
+    background-color: #a6c98d;
+    padding: 30px 20px 20px;
+    margin-top: 25px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.site-title {
+    margin: 0 0 20px;
+    color: #203b24;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    color: #203b24;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.nav-link:hover {
+    color: white;
+}
+
+
+/* SECTIONS */
+
+.section {
+    padding: 40px 0;
+    border-bottom: 2px solid #dce6d5;
+    scroll-margin-top: 20px;
+}
+
+.section-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    color: #315a37;
+}
+
+
+/* PLANT GALLERY */
+
+.plant-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.plant-card {
+    position: relative;
+    background-color: white;
+    border: 3px solid #354b38;
+    border-radius: 18px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.07);
+}
+
+.photo-area {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #e4e9df;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.plant-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-placeholder {
+    color: #71806e;
+    font-weight: 700;
+}
+
+.plant-info {
+    padding: 12px 5px 5px;
+}
+
+.plant-name {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 5px 0;
+}
+
+.category-tag {
+    display: inline-block;
+    background-color: #e4efdc;
+    color: #41633f;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: 800;
+    margin: 5px 0;
+}
+
+.watering-frequency {
+    color: #62745e;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.watering-status {
+    font-size: 14px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+.watered {
+    color: #438b45;
+}
+
+.needs-water {
+    color: #c18b24;
+}
+
+
+/* BUTTONS */
+
+.water-button,
+.add-button {
+    background-color: #709d60;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 11px 20px;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.water-button:hover,
+.add-button:hover {
+    background-color: #527c46;
+    transform: translateY(-2px);
+}
+
+.water-button {
+    margin-top: 5px;
+}
+
+.delete-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    background-color: #ffffff;
+    color: #b44c42;
+    font-size: 20px;
+    font-weight: 800;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.delete-button:hover {
+    background-color: #f8d8d4;
+}
+
+.table-delete-button {
+    background-color: #f1d8d4;
+    color: #9b4037;
+    border: none;
+    border-radius: 15px;
+    padding: 6px 12px;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.table-delete-button:hover {
+    background-color: #e9bdb7;
+}
+
+
+/* ADD PLANT FORM */
+
+.plant-form {
+    background-color: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.field label {
+    font-weight: 800;
+    margin-bottom: 8px;
+    color: #36533a;
+}
+
+.field input,
+.field select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #dce6d5;
+    border-radius: 10px;
+    background-color: #fbfcf9;
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    color: #263b2a;
+}
+
+.field input:focus,
+.field select:focus {
+    outline: none;
+    border-color: #80a96f;
+}
+
+.add-button {
+    width: 100%;
+    font-size: 15px;
+    padding: 13px;
+}
+
+.form-message {
+    text-align: center;
+    font-weight: 700;
+    color: #527c46;
+}
+
+
+/* TRACKER TABLE */
+
+.tracker-wrap {
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.tracker-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.tracker-table th {
+    background-color: #dcebd4;
+    color: #315a37;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    padding: 15px 10px;
+}
+
+.tracker-table td {
+    padding: 15px 10px;
+    border-bottom: 1px solid #e5eae1;
+    font-weight: 700;
+}
+
+.status-cell {
+    text-align: center;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+.watered-dot {
+    background-color: #64a65c;
+}
+
+.needs-dot {
+    background-color: #edc34d;
+}
+
+
+/* TRACKER KEY */
+
+.tracker-key {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.tracker-key div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+/* EMPTY MESSAGES */
+
+.empty-message {
+    text-align: center;
+    color: #879381;
+    padding: 20px;
+    font-weight: 700;
+}
+
+.form-message:empty,
+.empty-message:empty {
+    display: none;
+}
+
+
+/* FOOTER */
+
+.footer {
+    text-align: center;
+    color: #71806e;
+    padding: 25px;
+    font-size: 14px;
+}
+
+
+/* SMALLER SCREENS */
+
+@media (max-width: 800px) {
+    .plant-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .navigation {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 550px) {
+    .plant-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .site-title {
+        font-size: 24px;
+    }
+
+    .plant-form {
+        padding: 20px;
+    }
+
+    .tracker-table {
+        min-width: 650px;
+    }
+}

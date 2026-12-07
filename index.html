@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Care Tracker</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- HEADER -->
+        <header class="header">
+            <h1 class="site-title">PLANT CARE TRACKER</h1>
+
+            <nav class="navigation">
+                <a href="#plants-section" class="nav-link">MY PLANTS</a>
+                <a href="#add-section" class="nav-link">ADD PLANTS</a>
+                <a href="#tracker-section" class="nav-link">TRACKER</a>
+            </nav>
+        </header>
+
+
+        <!-- MY PLANTS SECTION -->
+        <section id="plants-section" class="section">
+
+            <h2 class="section-title">MY PLANTS</h2>
+
+            <div id="plant-gallery" class="plant-gallery"></div>
+
+            <p id="empty-gallery" class="empty-message">
+                You haven't added any plants yet!
+            </p>
+
+        </section>
+
+
+        <!-- ADD PLANTS SECTION -->
+        <section id="add-section" class="section">
+
+            <h2 class="section-title">ADD A PLANT</h2>
+
+            <form id="plant-form" class="plant-form">
+
+                <div class="field">
+                    <label for="plant-name">Plant Name</label>
+                    <input
+                        type="text"
+                        id="plant-name"
+                        placeholder="Enter your plant's name"
+                        required
+                    >
+                </div>
+
+                <div class="field">
+                    <label for="plant-category">Plant Category</label>
+
+                    <select id="plant-category" required>
+                        <option value="">Select a category</option>
+                        <option value="Tropical">Tropical</option>
+                        <option value="Succulents and Cacti">Succulents and Cacti</option>
+                        <option value="Trailing Vines">Trailing Vines</option>
+                        <option value="Ferns and Palms">Ferns and Palms</option>
+                        <option value="Flowering and Specialty Plants">Flowering and Specialty Plants</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="watering-frequency">Watering Frequency</label>
+
+                    <select id="watering-frequency" required>
+                        <option value="">How often does it need water?</option>
+                        <option value="1">Every day</option>
+                        <option value="2">Every 2 days</option>
+                        <option value="3">Every 3 days</option>
+                        <option value="4">Every 4 days</option>
+                        <option value="5">Every 5 days</option>
+                        <option value="7">Every 7 days</option>
+                        <option value="10">Every 10 days</option>
+                        <option value="14">Every 14 days</option>
+                        <option value="21">Every 21 days</option>
+                        <option value="30">Every 30 days</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="plant-photo">Upload Plant Photo</label>
+                    <input
+                        type="file"
+                        id="plant-photo"
+                        accept="image/*"
+                    >
+                </div>
+
+                <button type="submit" class="add-button">
+                    ADD PLANT
+                </button>
+
+                <p id="form-message" class="form-message"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- TRACKER SECTION -->
+        <section id="tracker-section" class="section">
+
+            <h2 class="section-title">WATERING TRACKER</h2>
+
+            <div class="tracker-wrap">
+
+                <table class="tracker-table">
+
+                    <thead>
+                        <tr>
+                            <th>PLANT</th>
+                            <th>LAST WATERED</th>
+                            <th>FREQUENCY</th>
+                            <th>STATUS</th>
+                            <th>DELETE</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tracker-body"></tbody>
+
+                </table>
+
+                <p id="empty-tracker" class="empty-message">
+                    Your watering tracker is empty.
+                </p>
+
+            </div>
+
+            <div class="tracker-key">
+                <div>
+                    <span class="status-dot watered-dot"></span>
+                    Watered recently
+                </div>
+
+                <div>
+                    <span class="status-dot needs-dot"></span>
+                    Needs watering
+                </div>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <p>Take care of your plants, one day at a time.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
